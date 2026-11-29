@@ -1,0 +1,41 @@
+{
+  "repo": "mzz235711/Workload-Drift-Benchmark",
+  "commit": "d2ca6319bd8e91ed781c3ac00f251c63ceaac9b5",
+  "license": "none declared in the repository",
+  "local_table_rows": {
+    "comments": 174305,
+    "posts": 91976,
+    "users": 40325,
+    "badges": 79851,
+    "votes": 328064
+  },
+  "comparison": {
+    "varying_table_queries/queries_2_tables": {
+      "n_queries": 14563,
+      "n_sampled": 200,
+      "n_failed": 199,
+      "median_log_diff": 0.0,
+      "p95_abs_log_diff": 0.0,
+      "share_exact": 1.0,
+      "seconds": 0.2
+    },
+    "varying_column_queries/queries_1_columns": {
+      "n_queries": 4128,
+      "n_sampled": 200,
+      "n_failed": 200,
+      "median_log_diff": null,
+      "p95_abs_log_diff": null,
+      "share_exact": null,
+      "seconds": 0.1
+    },
+    "varying_value_queries/value_distribution_1_1": {
+      "n_queries": 2000,
+      "n_sampled": 100,
+      "n_failed": 100,
+      "median_log_diff": null,
+      "p95_abs_log_diff": null,
+      "share_exact": null,
+      "seconds": 0.1
+    }
+  }
+}

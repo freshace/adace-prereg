@@ -1,0 +1,30 @@
+{
+  "dataset": "imdb",
+  "file_rows": 50000,
+  "mask_kept": 49982,
+  "pool_rows": 49982,
+  "row_match": "49982/49982",
+  "row_match_all": true,
+  "dropped_rows": [
+    1450,
+    3329,
+    6749,
+    11232,
+    15763,
+    16512,
+    18359,
+    21967,
+    27515,
+    29834,
+    33317,
+    35725,
+    36287,
+    36776,
+    38479,
+    38940,
+    48883,
+    49943
+  ],
+  "rows_without_estimate": [],
+  "dropped_equals_missing": false
+}

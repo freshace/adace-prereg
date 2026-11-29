@@ -1,0 +1,20 @@
+{
+  "dataset": "imdb",
+  "alignment": {
+    "method": "dedup keep_mask",
+    "pool": "49982/49982",
+    "test": "766/766"
+  },
+  "item1_pipeline_runs": true,
+  "item2_all_finite": true,
+  "item3_trigger_rate": 0.201,
+  "item3_within_0.1_0.5": true,
+  "item4_experts_and_stacker_seed_invariant": {
+    "experts_fitted_once": true,
+    "stackridge_reused_across_gate_seeds": true,
+    "gate_predictions_differ_between_seeds": true
+  },
+  "item4_note": "v2 retrained the experts per seed and found the MLP expert to be seed-sensitive (max deviation 2.2e8); the archive therefore fits the experts once, which is what this run reproduces",
+  "item5_checkpoint_roundtrip": true,
+  "note": "no AdaCE-vs-baseline comparison was computed or inspected"
+}

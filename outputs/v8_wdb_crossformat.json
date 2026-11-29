@@ -1,0 +1,13 @@
+{
+  "rewrite_equivalence": {
+    "checked": 200,
+    "mismatches": 0
+  },
+  "cross_format_control": "20/20",
+  "metafeature_usable": "20/20",
+  "s_max_range": [
+    0.33,
+    0.33
+  ],
+  "policy": "timestamp literals become integer epoch seconds (UTC) before signing, execution and metafeature extraction"
+}

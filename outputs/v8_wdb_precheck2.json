@@ -1,0 +1,225 @@
+{
+  "repo_commit": "d2ca6319bd8e91ed781c3ac00f251c63ceaac9b5",
+  "signature": "sql_sig on the original SQL (contains column/operator/constant)",
+  "positive_control": "20/20",
+  "tiers": {
+    "table/queries_2_tables": {
+      "raw": 14563,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 3525,
+      "remaining": 11038,
+      "enough_1000": true
+    },
+    "table/queries_3_tables": {
+      "raw": 23292,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 686,
+      "remaining": 22606,
+      "enough_1000": true
+    },
+    "table/queries_4_tables": {
+      "raw": 16975,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 168,
+      "remaining": 16807,
+      "enough_1000": true
+    },
+    "table/queries_5_tables": {
+      "raw": 7857,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 2,
+      "remaining": 7855,
+      "enough_1000": true
+    },
+    "table/queries_6_tables": {
+      "raw": 3252,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 0,
+      "remaining": 3252,
+      "enough_1000": true
+    },
+    "column/queries_1_columns": {
+      "raw": 4128,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 1980,
+      "remaining": 2148,
+      "enough_1000": true
+    },
+    "column/queries_2_columns": {
+      "raw": 5812,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 662,
+      "remaining": 5150,
+      "enough_1000": true
+    },
+    "column/queries_3_columns": {
+      "raw": 7078,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 77,
+      "remaining": 7001,
+      "enough_1000": true
+    },
+    "column/queries_4_columns": {
+      "raw": 7849,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 6,
+      "remaining": 7843,
+      "enough_1000": true
+    },
+    "column/queries_5_columns": {
+      "raw": 7966,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 1,
+      "remaining": 7965,
+      "enough_1000": true
+    },
+    "column/queries_6_columns": {
+      "raw": 7533,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 0,
+      "remaining": 7533,
+      "enough_1000": true
+    },
+    "column/queries_7_columns": {
+      "raw": 6704,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 0,
+      "remaining": 6704,
+      "enough_1000": true
+    },
+    "column/queries_8_columns": {
+      "raw": 5572,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 0,
+      "remaining": 5572,
+      "enough_1000": true
+    },
+    "column/queries_9_columns": {
+      "raw": 4245,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 0,
+      "remaining": 4245,
+      "enough_1000": true
+    },
+    "value/value_distribution_1_1": {
+      "raw": 2000,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 0,
+      "remaining": 2000,
+      "enough_1000": true
+    },
+    "value/value_distribution_2_2": {
+      "raw": 1999,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 0,
+      "remaining": 1999,
+      "enough_1000": true
+    },
+    "value/value_distribution_2_3": {
+      "raw": 2000,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 0,
+      "remaining": 2000,
+      "enough_1000": true
+    },
+    "value/value_distribution_2_5": {
+      "raw": 1999,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 0,
+      "remaining": 1999,
+      "enough_1000": true
+    },
+    "value/value_distribution_2_7": {
+      "raw": 2000,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 0,
+      "remaining": 2000,
+      "enough_1000": true
+    },
+    "value/value_distribution_3_2": {
+      "raw": 1999,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 0,
+      "remaining": 1999,
+      "enough_1000": true
+    },
+    "value/value_distribution_5_2": {
+      "raw": 1216,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 0,
+      "remaining": 1216,
+      "enough_1000": true
+    },
+    "value/value_distribution_7_2": {
+      "raw": 2000,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 0,
+      "remaining": 2000,
+      "enough_1000": true
+    },
+    "label/large_label_queries": {
+      "raw": 32970,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 2747,
+      "remaining": 30223,
+      "enough_1000": true
+    },
+    "label/small_label_queries": {
+      "raw": 32969,
+      "unsupported": 0,
+      "dup_vs_pool": 0,
+      "dup_vs_test": 0,
+      "dup_within": 1547,
+      "remaining": 31422,
+      "enough_1000": true
+    }
+  },
+  "tiers_below_1000": [],
+  "note": "timestamp conversion applied only to the SQL written for execution"
+}
