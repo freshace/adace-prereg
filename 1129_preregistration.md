@@ -407,12 +407,12 @@ Meng 的查询使用 `'...'::timestamp` 字面量，而本地 Stats 的 `Creatio
 
 | 项 | 值 |
 |---|---|
-| 仓库 | `https://github.com/freshace/adace-prereg`（private） |
+| 仓库 | `https://github.com/freshace/adace-prereg`（**public**，2026-11-29 21:47 由 private 转为公开） |
 | 包内 commit | `a0a1e32`（17 个文件：预注册、冻结记录、哈希、7 个脚本、6 份输出） |
 | 推送时间 | **2026-11-29T13:35:45Z**（= 21:35:45 +08:00），由 GitHub 记录 |
 | 内容 | §8.0–§8.10 全部条目、两条偏离登记、24 档去重表、PG 快照与估计重算脚本、流程检查输出 |
 
-仓库只含预注册材料，不含项目代码（未整理的工作区不随之上传）。审稿或需要核验时，可由通讯作者将该仓库转为公开或提供访问。
+仓库只含预注册材料，不含项目代码（未整理的工作区不随之上传）。最初创建为 private，未登录 GitHub 的浏览器访问会得到 404（GitHub 对私有仓库的标准行为）；为使审稿人可直接核验，已于 21:47 转为 public，匿名访问返回 HTTP 200。内容无任何未发表数据，只有设计与流程记录。
 
 **时间线（全部早于任何分析结果）**
 
@@ -428,3 +428,6 @@ Meng 的查询使用 `'...'::timestamp` 字面量，而本地 Stats 的 `Creatio
 | 21:35 | **推送私有仓库（外部时间戳）** |
 | 21:40 | 24 档全表完成（合计 192,577 条可用） |
 
+**公开访问验证**：`GET https://github.com/freshace/adace-prereg` 匿名请求返回 **HTTP 200**；
+仓库根目录可见 `1129_preregistration.md`、`1129_freeze_decision.md`、`1129_preregistration.sha256`、
+`README.md`、`scripts/`、`outputs/`。
